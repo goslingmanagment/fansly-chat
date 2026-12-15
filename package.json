@@ -36,6 +36,6 @@
   "dependencies": {
     "@chatgoose/hotkeys": "link:./vendor/chatgoose-hotkeys",
     "@kernel/sdk": "link:./vendor/kernel-sdk",
-    "zod": "^4.1.5"
+    "zod": "^4.6.6"
   }
 }
